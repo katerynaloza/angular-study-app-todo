@@ -1,0 +1,27 @@
+.page {
+    min-height: 100dvh;
+    background: #f7f7fb;
+    color: #111827;
+    padding: 16px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 0 12px;
+}
+
+.title {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: .2px;
+}
+
+.section { margin-top: 16px; }
+.section-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #6b7280;
+    margin: 8px 2px 8px;
+}

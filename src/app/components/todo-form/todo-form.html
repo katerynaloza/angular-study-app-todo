@@ -1,0 +1,19 @@
+<form class="form" (ngSubmit)="submit()" autocomplete="off" aria-label="Add todo">
+    <label class="visually-hidden" for="todoTitle">Task title</label>
+    <input
+        id="todoTitle"
+    class="input"
+    type="text"
+    name="title"
+    placeholder="What needs to be done?"
+    [(ngModel)]="title"         
+    required
+    minlength="1"
+    maxlength="120"
+    aria-required="true"
+        />
+
+    <button class="btn" type="submit" aria-label="Add">
+        Add
+    </button>
+</form>

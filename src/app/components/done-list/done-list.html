@@ -1,0 +1,25 @@
+<div class="done">
+    <ul class="list" role="list">
+        <li *ngFor="let todo of todos" class="item">
+        <app-todo-item
+            [todoId]="todo.id"
+            [title]="todo.title"
+            [done]="true"
+            (toggle)="toggleTodo.emit($event)"
+            (remove)="deleteTodo.emit($event)">
+        </app-todo-item>
+        </li>
+        <li *ngIf="todos.length === 0" class="empty">
+        <p>Nothing completed yet.</p>
+        </li>
+    </ul>
+
+    <button
+        *ngIf="todos.length"
+        class="clear-btn"
+        type="button"
+        (click)="clearAll.emit()"
+        aria-label="Clear completed">
+        Clear completed ({{ todos.length }})
+    </button>
+</div>

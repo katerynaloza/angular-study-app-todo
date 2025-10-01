@@ -1,0 +1,18 @@
+.done { display: grid; gap: 8px; }
+.list { display: grid; gap: 8px; }
+.item { list-style: none; }
+.empty {
+    text-align: center;
+    color: #9ca3af;
+    font-size: 14px;
+    padding: 8px 0;
+}
+.clear-btn {
+    justify-self: center;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid #fca5a5;
+    background: #fff1f2;
+    color: #b91c1c;
+    font-weight: 600;
+}

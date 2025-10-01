@@ -1,0 +1,18 @@
+<article class="card" [class.card--done]="done" aria-label="Todo item">
+    <button
+        class="checkbox"
+        type="button"
+        (click)="toggle.emit(todoId)"
+        [attr.aria-pressed]="done">
+        <span class="checkbox__dot" *ngIf="isCompleted" aria-hidden="true">✓</span>
+    </button>
+
+    <div class="content">
+        <p class="title" [class.title--done]="done">{{ title }}</p>
+    </div>
+
+    <div class="actions" role="group" aria-label="Actions">
+        <button class="icon-btn" type="button" (click)="edit.emit(todoId)" aria-label="Edit">✎</button>
+        <button class="icon-btn danger" type="button" (click)="delete.emit(todoId)" aria-label="Delete">🗑</button>
+    </div>
+</article>

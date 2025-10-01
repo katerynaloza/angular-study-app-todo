@@ -1,0 +1,32 @@
+.card {
+    display: grid;
+    grid-template-columns: 28px 1fr auto;
+    gap: 10px;
+    align-items: center;
+    background: #fff;
+    border-radius: 12px;
+    padding: 12px;
+    border: 1px solid #e5e7eb;
+}
+
+.card--done { opacity: .75; }
+
+.checkbox {
+    width: 24px; height: 24px; border-radius: 999px;
+    border: 2px solid #d1d5db; background: #fff;
+    display: grid; place-items: center;
+}
+.checkbox[aria-pressed="true"] { background: #10b981; border-color: #10b981; color: #fff; }
+
+.checkbox__dot { font-size: 14px; line-height: 1; }
+
+.content { overflow: hidden; }
+.title { font-size: 15px; }
+.title--done { text-decoration: line-through; color: #6b7280; }
+
+.actions { display: grid; grid-auto-flow: column; gap: 6px; }
+.icon-btn {
+    min-width: 36px; height: 36px; border-radius: 10px;
+    border: 1px solid #e5e7eb; background: #f9fafb;
+}
+.icon-btn.danger { border-color: #fecaca; background: #fff1f2; }
