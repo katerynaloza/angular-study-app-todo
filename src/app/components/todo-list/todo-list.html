@@ -6,7 +6,7 @@
       [isCompleted]="todo.done"
       (toggle)="toggleTodo.emit($event)"
       (edit)="editTodo.emit($event)"
-      (remove)="deleteTodo.emit($event)">
+      (delete)="deleteTodo.emit($event)">
     </app-todo-item>
   </li>
 

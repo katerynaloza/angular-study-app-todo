@@ -1,11 +1,12 @@
 import { Component, Input, Output, EventEmitter, ChangeDetectionStrategy } from '@angular/core';
-import { TodoItem } from '../todo-item/todo-item'; 
+import { TodoItem } from '../todo-item/todo-item';
 import { Todo } from '../../core/models/todo.model';
+import { NgForOf, NgIf } from '@angular/common';
 
 @Component({
   selector: 'app-todo-list',
   standalone: true,
-  imports: [ TodoItem],
+  imports: [TodoItem, NgForOf, NgIf],
   templateUrl: './todo-list.html',
   styleUrl: './todo-list.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
